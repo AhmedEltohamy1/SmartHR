@@ -3,7 +3,7 @@
 A browser-based Human Resources platform that unifies people, time, leave, payroll and reporting in one workspace. Built with **plain HTML, CSS and ES2020 JavaScript** — no build step, no bundler, no framework.
 
 > 
-> Developer: **Ahmed Elsayed Mohamed Abdo Eltohamy** (24030192)  
+> Developer: Ahmed Eltohamy
 > Instructor: Dr. Ahmad Nagm · 
 
 ---
