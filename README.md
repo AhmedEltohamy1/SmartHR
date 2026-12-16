@@ -2,7 +2,7 @@
 
 A browser-based Human Resources platform that unifies people, time, leave, payroll and reporting in one workspace. Built with **plain HTML, CSS and ES2020 JavaScript** — no build step, no bundler, no framework.
 
-> **CF313 Software Engineering** course project · Innovation University · Faculty of Computers & Information Technology  
+> 
 > Developer: **Ahmed Elsayed Mohamed Abdo Eltohamy** (24030192)  
 > Instructor: Dr. Ahmad Nagm · 
 
