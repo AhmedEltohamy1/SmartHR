@@ -4,7 +4,7 @@ A browser-based Human Resources platform that unifies people, time, leave, payro
 
 > **CF313 Software Engineering** course project · Innovation University · Faculty of Computers & Information Technology  
 > Developer: **Ahmed Elsayed Mohamed Abdo Eltohamy** (24030192)  
-> Instructor: Dr. Ahmad Nagm · TA: Eng. Fatema Khaled
+> Instructor: Dr. Ahmad Nagm · 
 
 ---
 
