@@ -91,7 +91,7 @@ On GitHub Pages the optional Node API is not available, so the application runs 
 
 - [Proposal](docs/SmartHR_Proposal.pdf)
 - [Software Requirements Specification (SRS)](docs/SmartHR_SRS.pdf) — 34 functional requirements, 14 non-functional requirements and six system models (context, level-1 DFD, use case, class, sequence, collaboration).
-- [Presentation](docs/SmartHR_Presentation.pdf) — 12-slide project overview.
+- [Presentation](docs/SmartHR_Presentation_CF311.pdf) — 12-slide project overview.
 
 ## License
 
