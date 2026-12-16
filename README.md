@@ -1,5 +1,7 @@
 # SmartHR — Smart HR System
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20SmartHR-F26B21?style=for-the-badge)](https://ahmedeltohamy1.github.io/SmartHR/)
+
 A browser-based Human Resources platform that unifies people, time, leave, payroll and reporting in one workspace. Built with **plain HTML, CSS and ES2020 JavaScript** — no build step, no bundler, no framework.
 
 
@@ -32,7 +34,8 @@ A browser-based Human Resources platform that unifies people, time, leave, payro
 
 ## Try the demo
 
-Open `index.html` in a browser, or double-click **`start.bat`**.
+Open `index.html` in a browser, or double-click **`start.bat`**.  
+You can also use the **[live demo on GitHub Pages](https://ahmedeltohamy1.github.io/SmartHR/)** directly.
 
 | Role | Email | Password |
 | --- | --- | --- |
@@ -63,7 +66,7 @@ The workflow in [`.github/workflows/pages.yml`](.github/workflows/pages.yml) pub
 1. Create an empty repository on GitHub (for example `SmartHR`).
 2. Push this project to the `main` branch.
 3. In **Settings → Pages**, if prompted, set **Source** to **GitHub Actions**.
-4. The site goes live at `https://<your-username>.github.io/<repo-name>/`.
+4. The site goes live at **https://ahmedeltohamy1.github.io/SmartHR/** (this project).
 
 On GitHub Pages the optional Node API is not available, so the application runs fully in static mode with `localStorage`.
 
