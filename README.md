@@ -53,7 +53,6 @@ The demo opens with a seeded dataset: **28 employees, 9 departments, 4 branches,
 
 ```bash
 node server/server.js
-# API     : http://127.0.0.1:8787/api/db
 ```
 
 The server exposes `GET /api/health`, `GET /api/db` and `PUT /api/db`, and persists the same JSON document to SQLite (`server/data/smarthr.db`). When the API is not reachable the client falls back to `localStorage` automatically.
