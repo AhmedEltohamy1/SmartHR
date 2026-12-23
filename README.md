@@ -53,7 +53,6 @@ The demo opens with a seeded dataset: **28 employees, 9 departments, 4 branches,
 
 ```bash
 node server/server.js
-# Website : http://127.0.0.1:8787/
 # API     : http://127.0.0.1:8787/api/db
 ```
 
